@@ -40,11 +40,6 @@ OF_ENABLE_ALL_PARTITION_TOOLS := 1
 OF_FBE_METADATA_MOUNT_IGNORE      := 1
 OF_SKIP_DECRYPTED_ADOPTED_STORAGE := 1
 
-ifeq ($(FIXED_DECRYPT),false)
-	# Set to 1 to skip the FBE decryption routines (prevents hanging at the Fox logo or Redmi/Mi logo)
-	OF_SKIP_FBE_DECRYPTION := 1
-endif
-
 # -----------------------------------------------------------------------------
 # Data format
 # -----------------------------------------------------------------------------
