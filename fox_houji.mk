@@ -43,6 +43,7 @@ OF_SKIP_DECRYPTED_ADOPTED_STORAGE := 1
 # -----------------------------------------------------------------------------
 # Data format
 # -----------------------------------------------------------------------------
+OF_FORCE_DATA_FORMAT_F2FS         := 1
 OF_FORCE_CASEFOLDING              := 1
 OF_UNBIND_SDCARD_F2FS             := 1
 OF_WIPE_METADATA_AFTER_DATAFORMAT := 1

@@ -8,3 +8,6 @@ vendor.gatekeeper.is_security_level_spu=0
 
 # Battery Property
 ro.charger.enable_suspend=1
+
+# Virtual A/B (write full OTAs directly to super+cust in recovery, no /data COW)
+ro.virtual_ab.skip_snapshot_creation=true
